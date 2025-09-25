@@ -1,0 +1,26 @@
+.language-box {
+  display: flex;
+  align-items: center;   /* vertical alignment */
+  justify-content: space-between; /* spacing between items */
+  border: 1px solid #333;
+  padding: 5px 10px;
+  width: 180px; /* adjust as needed */
+  box-sizing: border-box;
+}
+
+.language-box .icon {
+  width: 20px; 
+  height: 20px;
+  margin-right: 8px;
+}
+
+.language-box .lang {
+  flex: 1;                 /* take remaining space */
+  text-align: center;      /* center text */
+  font-size: 14px;
+}
+
+.language-box .arrow {
+  font-size: 12px;
+  margin-left: 8px;
+}

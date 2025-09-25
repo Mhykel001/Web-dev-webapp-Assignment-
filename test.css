@@ -1,0 +1,42 @@
+
+    .seventh-section,
+.eight-section {
+  display: flex;
+  justify-content: space-between;
+  padding: 60px 90px;
+  gap: 5%;
+  background-color: white;
+}
+
+.eight-section {
+  background-color: #f5f6f7;
+  border: 1px solid rgb(118, 114, 114);
+}
+
+/* left column */
+.ss-text {
+  flex: 1;
+  max-width: 300px;
+}
+
+/* right column wrapper */
+.ss-right {
+  flex: 2;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* two columns */
+  gap: 30px 40px; /* row + column spacing */
+}
+
+/* styling tweaks */
+.ssHead h2 {
+  font-size: 18px;
+  color: #128ee1;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.ssPara {
+  font-size: 15px;
+  color: #444;
+  line-height: 1.4;
+}
